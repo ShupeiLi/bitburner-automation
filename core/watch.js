@@ -11,6 +11,9 @@ export async function main(ns) {
         ns.run("/core/buy-programs.js");
         await ns.sleep(500);
 
+        ns.run("/core/player.js");
+        await ns.sleep(500);
+
         ns.run("/core/nuke.js");
         await ns.sleep(500);
 
@@ -20,7 +23,10 @@ export async function main(ns) {
         ns.run("/core/scan.js");
         await ns.sleep(500);
 
-        ns.run("/core/deploy.js");
+        ns.run("/core/clean.js");
+        await ns.sleep(500);
+
+        ns.run("/core/attack.js");
         await ns.sleep(500);
 
         ns.run("/core/status.js");
