@@ -1,0 +1,26 @@
+backup
+# dependencies
+node_modules/
+
+# Bitburner exported saves
+bitburnerSave_*.json
+bitburnerSave_*.txt
+*.save
+
+# recovered temp output
+recovered_tmp/
+backup/
+tmp/
+
+# logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# generated typings
+NetScriptDefinitions.d.ts
