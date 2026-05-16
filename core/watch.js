@@ -14,7 +14,13 @@ export async function main(ns) {
         ns.run("/core/player.js");
         await ns.sleep(500);
 
+        ns.run("/core/factions.js");
+        await ns.sleep(500);
+
         ns.run("/core/nuke.js");
+        await ns.sleep(500);
+
+        ns.run("/core/backdoor.js");
         await ns.sleep(500);
 
         ns.run("/core/buy-servers.js");
@@ -27,6 +33,9 @@ export async function main(ns) {
         await ns.sleep(500);
 
         ns.run("/core/attack.js");
+        await ns.sleep(500);
+
+        ns.run("/core/hacknet.js");
         await ns.sleep(500);
 
         ns.run("/core/status.js");
